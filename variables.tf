@@ -1,3 +1,11 @@
+variable "project" {
+  type = string
+}
+
+variable "environment" {
+  type = string
+}
+
 variable "ami_id" {
   type        = string
 }
@@ -8,4 +16,12 @@ variable "instance_type" {
 
 variable "environment" {
   type        = string
+}
+
+variable "security_group_ids" {
+  type = list(string)
+}
+
+variable "tags" {
+  type = map(string)
 }
